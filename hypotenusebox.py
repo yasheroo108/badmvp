@@ -220,5 +220,3 @@ finally:
     feed.release() # good practice // apparently// closes video and frees up memeory?
     cv2.destroyAllWindows()
 
-    # print(preoverlay.shape, warped_overlay.shape, overlay.shape)
-    print(frame.shape)
